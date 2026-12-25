@@ -37,12 +37,3 @@ Sunny Isles Beach led estimated home-value growth. Bal Harbour led estimated ren
 In Sunny Isles Beach the burdened share rose even as the estimated count fell from 3,090 to 2,839. The number with a computed ratio fell faster, from 5,049 to 4,239. Owner occupancy rose from 49.0% to 54.2%, while the renter share fell from 51.0% to 45.8%.
 
 [Home values](visualizations/home.png) · [Gross rents](visualizations/rent.png) · [Owner costs](visualizations/owner_cost.png) · [Tenure](visualizations/owner_pct.png)
-
-## Sources and calculations
-
-- U.S. Census Bureau ACS five-year detailed tables, Florida incorporated places. [2019 prototype files](https://www2.census.gov/programs-surveys/acs/summary_file/2019/prototype/5YRData/) and [2024 summary files](https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/). The API requested a key. The included CSV extracts preserve all original table columns and codes for the four selected places, changing delimiters to commas.
-- B25077 covers owner-occupied home values, B25064 monthly gross rent for cash renters, B25088 monthly selected costs across all owner-occupied units, B19013 household income and B25003 tenure. B25088 cell 001 includes homes with and without mortgages. The Bal Harbour 4001 estimate with margin code −333333333 indicates $4,000 or more.
-- B25070 cells 007–010 count renters spending at least 30% of income on gross rent. Cell 010 captures at least 50%. Divide by cell 001 minus 011 to exclude uncomputed ratios. Shares and growth gaps have no formal significance tests.
-- [BLS CPI-U](https://data.bls.gov/timeseries/CUUR0000SA0), national all items, unadjusted. Average the 12 monthly observations in each end year. Multiply earlier ACS dollars and margins by 313.689 / 255.657 (rounded here). Real percentage change equals 100 × (later / adjusted earlier − 1).
-- For independent periods, the approximate 90% margin for a difference is the square root of the sum of squared comparable margins. No multiple-comparison correction. National CPI tracks general purchasing power. Local prices may differ.
-- Survey medians can shift with household composition and mortgage mix. Home values are estimates rather than sales records. Two pooled periods cannot identify annual turning points, causes or changes for individual residents.
