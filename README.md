@@ -1,3 +1,63 @@
+# Sunny Isles Beach Housing Market Analysis
+
+An exploratory data analysis of housing affordability, property values,
+rental costs, and household income across four coastal municipalities
+in Miami-Dade County, Florida.
+
+## Research Question
+
+**Has housing become less affordable in Sunny Isles Beach between
+2015–2019 and 2020–2024, and how do these changes compare with
+neighboring coastal municipalities?**
+
+## Project Overview
+
+This project investigates whether household income has kept pace
+with rising housing costs in Sunny Isles Beach, Florida, using
+publicly available U.S. Census Bureau American Community Survey
+(ACS) five-year estimates.
+
+The analysis compares two nonoverlapping survey periods:
+
+- **2015–2019** — Baseline period
+- **2020–2024** — Comparison period
+
+All monetary values are adjusted for inflation to 2024 dollars
+using the Consumer Price Index (CPI-U).
+
+## Geographic Scope
+
+- Sunny Isles Beach
+- Aventura
+- Bal Harbour
+- Miami Beach
+
+## Research Objectives
+
+- Measure changes in median home values and rental costs.
+- Determine whether household income has kept pace with housing costs.
+- Evaluate changes in housing affordability and rent burden.
+- Compare housing market trends across neighboring municipalities.
+- Examine changes in homeownership and rental distribution.
+
+## Tools and Technologies
+
+Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook
+
+## Key Findings
+
+**Median monthly owner costs rose 44.6% after inflation in Sunny
+Isles Beach.** Among the three municipalities with exact estimates
+in both periods, Sunny Isles Beach experienced the largest estimated
+increase. The Census reports Bal Harbour's later median in an
+open-ended category, so its exact growth is unknown.
+
+[Executed analysis](notebooks/housing_market_eda.ipynb) · [Research brief](brief.md) · [Data tables](data/processed)
+
+![Growth of housing costs and income](visualizations/growth.png)
+
+The analysis uses two consecutive, nonoverlapping five-year ACS survey periods (2015–2019 and 2020–2024) to minimize statistical dependence between estimates and compare housing affordability before and during the pandemic and subsequent economic recovery.
+
 # Sunny Isles Beach housing market analysis
 
 **Median monthly owner costs rose 44.6% after inflation in Sunny Isles Beach.** Among the three places with exact estimates in both periods, Sunny Isles Beach had the largest estimated increase. The Census reports Bal Harbour's later median in an open-ended category, so its exact growth is unknown.
